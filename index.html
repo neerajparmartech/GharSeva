@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b39">
+<meta name="description" content="GharSevaIndia brings trusted home services to your doorstep. Electrician, plumber, AC repair, cleaning and more across India.">
+<title>GharSevaIndia | Home Services, One Tap Away</title>
+<style>
+:root{--navy:#071b39;--blue:#1769ff;--cyan:#69e2ff;--orange:#ff9d36;--ink:#10203c;--muted:#63718a;--paper:#f5f8ff;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.wrap{width:min(1160px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:50;background:#071b39eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff16;color:white}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;letter-spacing:-.7px}
+.brand-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#64e5ff,#1769ff);display:grid;place-items:center;color:#071b39;font-size:21px;box-shadow:0 6px 22px #1769ff55}
+.brand span{color:var(--orange)}
+.nav-links{display:flex;gap:28px;align-items:center;color:#c9d6eb;font-size:14px}
+.nav-links a:hover{color:white}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:14px;padding:14px 21px;font-weight:800;cursor:pointer;transition:.25s}
+.nav-cta,.btn-primary{background:linear-gradient(135deg,#ffb44c,#ff8428);color:#1d2a42;box-shadow:0 10px 25px #ff9d3630}
+.nav-cta:hover,.btn:hover{transform:translateY(-3px);filter:brightness(1.04)}
+.hero{position:relative;background:radial-gradient(ellipse at 80% 30%,#174c93 0%,transparent 38%),linear-gradient(130deg,#071b39,#0b2b58 65%,#123c79);color:white;padding:85px 0 100px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:550px;height:550px;border:1px solid #ffffff12;border-radius:50%;right:-130px;top:-160px;box-shadow:0 0 0 70px #ffffff05,0 0 0 140px #ffffff03}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #ffffff2a;background:#ffffff0d;border-radius:99px;color:#bfeaff;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.dot{width:7px;height:7px;background:#60e6a3;border-radius:50%;box-shadow:0 0 12px #60e6a3}
+h1{font-size:clamp(42px,6vw,74px);line-height:1.04;letter-spacing:-3.8px;margin:25px 0}
+h1 .shine{background:linear-gradient(90deg,#73e5ff,#ffb24c);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-copy{font-size:17px;line-height:1.8;color:#c5d4ea;max-width:570px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 24px}
+.btn-primary{padding:17px 25px}
+.btn-glass{border:1px solid #ffffff30;background:#ffffff0c;color:white;padding:17px 22px}
+.btn-glass:hover{background:#ffffff18}
+.micro{font-size:12px;color:#9fb5d4;display:flex;align-items:center;gap:9px}
+.hero-art{min-height:475px;position:relative;display:grid;place-items:center}
+.glow{position:absolute;width:320px;height:320px;background:#267aff65;filter:blur(70px);border-radius:50%}
+.phone{width:255px;height:490px;border:8px solid #1d2b42;border-radius:40px;background:#f7f9ff;position:relative;z-index:2;transform:rotate(7deg);box-shadow:25px 35px 70px #0007,0 0 0 2px #7b91b2;overflow:hidden;color:#10203c}
+.phone:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);height:20px;width:95px;background:#1d2b42;border-radius:0 0 14px 14px;z-index:3}
+.phone-top{padding:29px 16px 15px;background:linear-gradient(135deg,#0b3b82,#1769ff);color:white}
+.phone-top small{opacity:.75}
+.phone-top h3{font-size:19px;margin:8px 0}
+.phone-search{background:white;color:#6a7891;border-radius:9px;padding:10px;font-size:10px;margin-top:12px}
+.phone-grid{padding:15px 12px;display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.phone-card{background:white;border-radius:12px;padding:12px 7px;text-align:center;box-shadow:0 4px 12px #12264a0c;font-size:10px;font-weight:800}
+.phone-card b{display:block;font-size:25px;margin-bottom:7px}
+.phone-banner{margin:0 12px;background:linear-gradient(120deg,#ffb24c,#ff8326);border-radius:13px;padding:13px;color:#172640;font-size:11px;font-weight:800}
+.phone-bottom{margin:14px 12px;background:white;border-radius:12px;padding:11px;display:flex;align-items:center;gap:9px;font-size:10px}
+.phone-bottom .mini{background:#e7efff;border-radius:8px;padding:10px;font-size:20px}
+.float-card{position:absolute;z-index:4;background:#fff;color:#142544;padding:14px 17px;border-radius:16px;box-shadow:0 18px 45px #0003;display:flex;gap:11px;align-items:center;animation:float 4s ease-in-out infinite}
+.float-card strong{display:block;font-size:12px}.float-card small{color:#75829a;font-size:10px}
+.float-one{left:-5px;top:80px}.float-two{right:-10px;bottom:85px;animation-delay:-2s}
+.float-icon{width:39px;height:39px;border-radius:12px;background:#e5f4ff;display:grid;place-items:center;font-size:20px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.trust-strip{background:white;padding:25px 0;box-shadow:0 8px 30px #0a265008}
+.trust-inner{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:10px;color:#4d5c76;font-size:13px;font-weight:700}
+.trust-item b{font-size:21px}
+section.content{padding:85px 0}
+.section-head{text-align:center;max-width:680px;margin:0 auto 42px}
+.kicker{color:#1769ff;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:1.8px}
+h2{font-size:clamp(29px,4vw,44px);letter-spacing:-1.8px;margin:13px 0}
+.section-head p{color:var(--muted);line-height:1.75}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.service{background:white;border:1px solid #e9eef8;border-radius:20px;padding:24px;transition:.25s;box-shadow:0 7px 25px #16365c06}
+.service:hover{transform:translateY(-6px);border-color:#b8d3ff;box-shadow:0 16px 35px #1769ff12}
+.service-icon{height:58px;width:58px;border-radius:17px;display:grid;place-items:center;font-size:28px;background:linear-gradient(135deg,#e8f5ff,#e8edff);margin-bottom:18px}
+.service h3{font-size:16px;margin-bottom:8px}.service p{font-size:12px;color:var(--muted);line-height:1.6}
+.how{background:#eaf1ff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:white;border-radius:22px;padding:30px;position:relative}
+.step-num{font-size:12px;font-weight:900;color:#1769ff;background:#eaf1ff;padding:8px 11px;border-radius:9px;display:inline-block;margin-bottom:20px}
+.step h3{font-size:20px;margin-bottom:10px}.step p{font-size:14px;line-height:1.7;color:var(--muted)}
+.india{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.india-art{min-height:300px;border-radius:28px;background:linear-gradient(135deg,#0a2852,#1769ff);display:grid;place-items:center;color:white;position:relative;overflow:hidden}
+.india-art .big{font-size:130px;filter:drop-shadow(0 20px 25px #0003)}
+.pin{position:absolute;background:white;color:#17345d;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:800;box-shadow:0 12px 30px #0002}
+.pin.a{top:22%;left:12%}.pin.b{bottom:20%;right:10%}
+.india-copy p{color:var(--muted);line-height:1.8;margin:15px 0 22px}
+.bullets{list-style:none;display:grid;gap:13px}.bullets li{font-size:14px;font-weight:700}.bullets li:before{content:"✓";color:#1769ff;background:#e6efff;border-radius:50%;padding:4px 7px;margin-right:10px}
+.final-cta{margin:0 0 85px;background:radial-gradient(circle at 80% 10%,#3c76d6,transparent 30%),linear-gradient(135deg,#071b39,#123c79);border-radius:30px;color:white;padding:65px 30px;text-align:center;overflow:hidden}
+.final-cta h2{font-size:clamp(30px,4vw,48px)}.final-cta p{color:#c6d7ef;line-height:1.7;margin:14px 0 27px}
+footer{background:#06152d;color:#9eb0cc;padding:35px 0}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .brand{color:white}footer small{font-size:12px}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:60;width:57px;height:57px;border-radius:50%;background:#20c86a;color:white;display:grid;place-items:center;font-size:27px;box-shadow:0 8px 25px #20c86a55;border:3px solid white}
+@media(max-width:850px){.hero-grid,.india{grid-template-columns:1fr}.hero-grid{text-align:center}.hero-copy{margin:auto}.hero-actions,.micro{justify-content:center}.hero-art{min-height:510px}.float-one{left:2%}.float-two{right:2%}.services{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.india-art{order:2}}
+@media(max-width:520px){.wrap{width:92%}.nav-inner{height:65px}.nav-links>a:not(.nav-cta){display:none}.brand{font-size:18px}.nav-cta{padding:11px 13px;font-size:12px}.hero{padding:60px 0 65px}h1{letter-spacing:-2.5px}.hero-copy{font-size:15px}.hero-art{transform:scale(.88);margin:-20px 0}.services{gap:11px}.service{padding:18px 14px}.service-icon{height:50px;width:50px;font-size:24px}.service h3{font-size:14px}.service p{font-size:11px}section.content{padding:65px 0}.trust-item{font-size:11px}.final-cta{margin-bottom:60px;padding:50px 20px}}
+</style>
+</head>
+<body>
+<nav>
+ <div class="wrap nav-inner">
+  <a class="brand" href="#"><div class="brand-mark">⌂</div>GharSeva<span>India</span></a>
+  <div class="nav-links"><a href="#services">Services</a><a href="#how">How It Works</a><a href="#india">Our Vision</a><a class="nav-cta" href="#download">↓ Get the App</a></div>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow"><span class="dot"></span> HOME SERVICES • MADE SIMPLE</div>
+   <h1>Your Home.<br>Your People.<br><span class="shine">GharSevaIndia.</span></h1>
+   <p class="hero-copy">From a dripping tap to a fan that won't spin, find local home service professionals with just a few taps. Bringing help closer to every home in India.</p>
+   <div class="hero-actions">
+    <a class="btn btn-primary" href="#download">📲 Download the App <span>↗</span></a>
+    <a class="btn btn-glass" href="#services">Explore Services ↓</a>
+   </div>
+   <div class="micro">🏡 Designed for villages, kasbas, towns & cities across India</div>
+  </div>
+  <div class="hero-art">
+   <div class="glow"></div>
+   <div class="float-card float-one"><div class="float-icon">⚡</div><div><strong>Electrician</strong><small>Home electrical help</small></div></div>
+   <div class="phone">
+    <div class="phone-top"><small>Namaste! 👋</small><h3>What do you need<br>fixed today?</h3><div class="phone-search">⌕ &nbsp; Search home services...</div></div>
+    <div class="phone-grid">
+     <div class="phone-card"><b>⚡</b>Electrician</div><div class="phone-card"><b>🚰</b>Plumber</div>
+     <div class="phone-card"><b>❄️</b>AC Repair</div><div class="phone-card"><b>🪚</b>Carpenter</div>
+     <div class="phone-card"><b>🧹</b>Cleaning</div><div class="phone-card"><b>🔧</b>Appliance</div>
+    </div>
+    <div class="phone-banner">✨ Your home, in good hands!</div>
+    <div class="phone-bottom"><div class="mini">🏠</div><div><strong>Local Home Services</strong><br><span style="color:#71809a">Help, just around the corner</span></div></div>
+   </div>
+   <div class="float-card float-two"><div class="float-icon">📍</div><div><strong>Near your home</strong><small>Village to city coverage</small></div></div>
+  </div>
+ </div>
+</header>
+
+<div class="trust-strip"><div class="wrap trust-inner">
+ <div class="trust-item"><b>🇮🇳</b> Built for India</div>
+ <div class="trust-item"><b>🏘️</b> Village to Metro</div>
+ <div class="trust-item"><b>🛠️</b> Everyday Home Help</div>
+ <div class="trust-item"><b>📱</b> Simple Booking</div>
+</div></div>
+
+<section class="content" id="services"><div class="wrap">
+ <div class="section-head"><div class="kicker">A service for every fix</div><h2>Meet your home's new helper</h2><p>Everyday repairs and home care, all gathered in one convenient place.</p></div>
+ <div class="services">
+  <article class="service"><div class="service-icon">⚡</div><h3>Electrician</h3><p>Switches, wiring, fans & electrical fixes.</p></article>
+  <article class="service"><div class="service-icon">🚰</div><h3>Plumber</h3><p>Leaky taps, pipes, motors & bathroom repairs.</p></article>
+  <article class="service"><div class="service-icon">❄️</div><h3>AC Repair</h3><p>Servicing, installation & cooling solutions.</p></article>
+  <article class="service"><div class="service-icon">🪚</div><h3>Carpenter</h3><p>Doors, furniture, fittings & woodwork.</p></article>
+  <article class="service"><div class="service-icon">🧹</div><h3>Home Cleaning</h3><p>Fresh, tidy spaces and deep cleaning help.</p></article>
+  <article class="service"><div class="service-icon">🔧</div><h3>Appliance Repair</h3><p>Fridge, washing machine, RO & more.</p></article>
+  <article class="service"><div class="service-icon">🎨</div><h3>Painting</h3><p>Give your walls a fresh new look.</p></article>
+  <article class="service"><div class="service-icon">🛡️</div><h3>Pest Control</h3><p>Home protection and pest management.</p></article>
+ </div>
+</div></section>
+
+<section class="content how" id="how"><div class="wrap">
+ <div class="section-head"><div class="kicker">Easy as 1 • 2 • 3</div><h2>Help is just a few taps away</h2><p>A simple experience made for busy homes everywhere.</p></div>
+ <div class="steps">
+  <article class="step"><span class="step-num">STEP 01</span><h3>Choose your service</h3><p>Find the repair or home service you need, from our simple service categories.</p></article>
+  <article class="step"><span class="step-num">STEP 02</span><h3>Set your location</h3><p>Enter your area, village, kasba, town or city to discover local service options.</p></article>
+  <article class="step"><span class="step-num">STEP 03</span><h3>Book & get help</h3><p>Connect with a service professional and get your home task moving.</p></article>
+ </div>
+</div></section>
+
+<section class="content" id="india"><div class="wrap india">
+ <div class="india-art"><div class="big">🇮🇳</div><div class="pin a">📍 Your neighbourhood</div><div class="pin b">🏠 Every home matters</div></div>
+ <div class="india-copy"><div class="kicker">One India. Every Home.</div><h2>From your village lane to the city skyline.</h2><p>GharSevaIndia is built with a big vision: making local home services easier to discover across India's villages, kasbas, towns and cities.</p><ul class="bullets"><li>Discover local service options</li><li>Simple, mobile-friendly experience</li><li>A growing home services marketplace</li></ul></div>
+</div></section>
+
+<section class="wrap" id="download"><div class="final-cta">
+ <div class="eyebrow">YOUR HOME SERVICE COMPANION</div>
+ <h2>Good help. Closer to home.</h2>
+ <p>Get GharSevaIndia and make everyday home services simpler.</p>
+ <a class="btn btn-primary" href="GharSevaIndia.apk" download>⬇ Download Android App</a>
+ <p style="font-size:11px;margin-top:18px;opacity:.8">Android APK • Replace this link with your official app download when ready</p>
+</div></section>
+
+<footer><div class="wrap footer-inner">
+ <a class="brand" href="#"><div class="brand-mark">⌂</div>GharSeva<span>India</span></a>
+ <small>Home Services, One Tap Away. 🇮🇳<br>© <span id="year"></span> GharSevaIndia. All rights reserved.</small>
+ <small>Village • Kasba • Town • City</small>
+</div></footer>
+
+<!-- Replace the number below with your official WhatsApp support number, including country code. -->
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp support">☏</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
